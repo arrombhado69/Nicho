@@ -1,0 +1,38 @@
+=== AURA NATURAL - INSTRUÇÕES DE DEPLOY ===
+
+✅ SOLUÇÃO: Se a página fica branca no GitHub Pages
+
+PASSO 1: Clone seu repositório
+$ git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+$ cd SEU-REPOSITORIO
+
+PASSO 2: Copie TODA a pasta static-export para a raiz do seu repositório
+
+PASSO 3: Configure no GitHub
+- Vá em Settings → Pages
+- Branch: main (ou a branch padrão)
+- Folder: /static-export
+- Clique em Save
+
+PASSO 4: Aguarde 2-5 minutos
+
+Seu site estará em:
+https://SEU-USUARIO.github.io/SEU-REPOSITORIO/#/
+
+=== SE AINDA FICAR BRANCO ===
+
+1. Abra DevTools (F12)
+2. Vá em Console
+3. Procure por erros vermelhos
+4. Copie o erro
+
+=== ESTRUTURA FINAL ===
+
+static-export/
+├── index.html
+├── 404.html
+├── .nojekyll (desativa Jekyll)
+├── assets/ (CSS + JS)
+└── images/ (18 imagens)
+
+✅ PRONTO! Site estático 100% funcional.
